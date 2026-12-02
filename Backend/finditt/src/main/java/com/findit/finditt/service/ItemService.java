@@ -45,4 +45,26 @@ public class ItemService {
         itemRepository.deleteById(id);
         return "Item deleted successfully";
     }
+
+
+
+    public List<Item> getItemsByStatus(String status) {
+        return itemRepository.findByStatus(status);
+    }
+
+
+    public List<Item> searchByTitle(String title) {
+        return itemRepository.findByTitleContainingIgnoreCase(title);
+    }
+
+
+    public List<Item> getItemsByCategory(String category) {
+        return itemRepository.findByCategoryIgnoreCase(category);
+    }
+
+
+    public List<Item> getItemsByLocation(String location) {
+        return itemRepository.findByLocationContainingIgnoreCase(location);
+    }
+
 }
