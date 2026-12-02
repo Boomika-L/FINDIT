@@ -30,7 +30,10 @@ public class SecurityConfig {
 
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/v1/auth/**").permitAll()
+                        .requestMatchers("/api/v1/items/**").authenticated()
+                        .requestMatchers("/api/v1/claims/**").authenticated()
                         .anyRequest().authenticated()
+
                 )
 
                 .sessionManagement(session -> session
