@@ -5,6 +5,7 @@ import com.findit.finditt.dto.ItemRequest;
 import com.findit.finditt.entity.Item;
 import com.findit.finditt.repositoty.ItemRepository;
 import lombok.RequiredArgsConstructor;
+import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -27,7 +28,11 @@ public class ItemService {
         item.setDate(request.getDate());
         item.setStatus(request.getStatus());
         item.setImageUrl(request.getImageUrl());
-
+        String email = SecurityContextHolder
+                .getContext()
+                .getAuthentication()
+                .getName();
+        item.setUserEmail(email);
         return itemRepository.save(item);
     }
 
