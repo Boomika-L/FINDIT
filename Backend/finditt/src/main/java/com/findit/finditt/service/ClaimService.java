@@ -127,4 +127,12 @@ public class ClaimService {
 
         return claimRepository.save(claim);
     }
+    public List<Claim> getMyClaims() {
+
+        String email = SecurityContextHolder.getContext()
+                .getAuthentication()
+                .getName();
+
+        return claimRepository.findByClaimantEmail(email);
+    }
 }
