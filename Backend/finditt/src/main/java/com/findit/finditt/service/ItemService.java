@@ -71,5 +71,12 @@ public class ItemService {
     public List<Item> getItemsByLocation(String location) {
         return itemRepository.findByLocationContainingIgnoreCase(location);
     }
+    public List<Item> getMyItems() {
 
+        String email = SecurityContextHolder.getContext()
+                .getAuthentication()
+                .getName();
+
+        return itemRepository.findByUserEmail(email);
+    }
 }

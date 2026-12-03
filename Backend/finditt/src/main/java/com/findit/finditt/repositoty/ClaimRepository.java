@@ -18,4 +18,5 @@ public interface ClaimRepository extends JpaRepository<Claim, Long> {
             String claimantEmail,
             String status
     );
+    List<Claim> findByItemIdAndStatus(Long itemId, String status);
 }

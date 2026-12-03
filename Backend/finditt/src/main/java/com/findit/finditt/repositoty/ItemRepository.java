@@ -16,7 +16,7 @@ public interface ItemRepository extends JpaRepository<Item, Long> {
     List<Item> findByCategoryIgnoreCase(String category);
 
     List<Item> findByLocationContainingIgnoreCase(String location);
-
+    List<Item> findByUserEmail(String userEmail);
 
 
 

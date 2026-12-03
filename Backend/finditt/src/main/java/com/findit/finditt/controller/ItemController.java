@@ -71,5 +71,8 @@ public class ItemController {
                 itemService.getItemsByLocation(location)
         );
     }
-
+    @GetMapping("/my-items")
+    public ResponseEntity<List<Item>> getMyItems() {
+        return ResponseEntity.ok(itemService.getMyItems());
+    }
 }

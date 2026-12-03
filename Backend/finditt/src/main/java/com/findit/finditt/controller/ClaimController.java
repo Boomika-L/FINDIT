@@ -23,4 +23,23 @@ public class ClaimController {
 
         return ResponseEntity.ok(claim);
     }
+
+    @GetMapping("/item/{itemId}")
+    public ResponseEntity<?> getClaimsForItem(@PathVariable Long itemId) {
+
+        return ResponseEntity.ok(
+                claimService.getClaimsForItem(itemId)
+        );
+    }
+
+
+    @PutMapping("/{claimId}/status")
+    public ResponseEntity<?> updateClaimStatus(
+            @PathVariable Long claimId,
+            @RequestParam String status) {
+
+        return ResponseEntity.ok(
+                claimService.updateClaimStatus(claimId, status)
+        );
+    }
 }
