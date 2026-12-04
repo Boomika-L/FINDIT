@@ -5,11 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="355d7345-affb-448e-a611-7e668b060815" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/finditt/src/main/java/com/findit/finditt/controller/ImageController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finditt/src/main/java/com/findit/finditt/service/ImageService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/finditt/src/main/java/com/findit/finditt/config/CloudinaryConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/finditt/src/main/java/com/findit/finditt/config/CloudinaryConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/finditt/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/finditt/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/finditt/src/main/java/com/findit/finditt/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/finditt/src/main/java/com/findit/finditt/security/SecurityConfig.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
